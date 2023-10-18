@@ -13,7 +13,7 @@
 ---
 
 
-## <img width="40" height="40" src="https://img.icons8.com/emoji/40/laptop-emoji.png" alt="laptop"/> Tecnoloías
+## <img width="40" height="40" src="https://img.icons8.com/emoji/40/laptop-emoji.png" alt="laptop"/> Tecnologías
 
 
 - <img width="30" height="30" src="https://img.icons8.com/color/30/html-5--v1.png" alt="html5"/> HTML5
